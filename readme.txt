@@ -41,7 +41,9 @@ Send WooCommerce orders to RD Station Marketing as conversion events, with field
 * Tags, funnel stage, lead owner and the opportunity flag
 * A delivery queue that retries failed sends automatically
 
-[Learn more about the Pro version](https://wpintegrations.net/plugins/)
+[Learn more about the Pro version](https://wpintegrations.net/plugins/connect-woocommerce-to-rd-station/)
+
+The full walkthrough is in the [getting-started guide](https://wpintegrations.net/docs/woocommerce-rd-station-getting-started/).
 
 = Source code and third-party libraries =
 
