@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WPIntegrations Connector with RD Station for WooCommerce">
-  <circle cx="128" cy="128" r="128" fill="#16234B"/>
-
-  <!-- Form card -->
-  <rect x="64.5" y="56.8" width="95.2" height="104.8" rx="11.9" fill="#FFFFFF"/>
-
-  <!-- Field rows; the first carries the accent so the mark keeps its colour
-       even where the badge is cropped. -->
-  <rect x="80.4" y="72.7" width="43.1" height="8.7" rx="4.35" fill="#00C2A8"/>
-  <rect x="80.4" y="93.3" width="52.6" height="8.7" rx="4.35" fill="#D6DEEE"/>
-  <rect x="80.4" y="113.9" width="27.9" height="8.7" rx="4.35" fill="#D6DEEE"/>
-
-  <!-- Send badge -->
-  <circle cx="172.4" cy="161.6" r="39.7" fill="#00C2A8"/>
-  <rect x="155.9" y="158.5" width="22.7" height="6.2" rx="3.1" fill="#FFFFFF"/>
-  <polygon points="172.8,148.8 190.1,161.6 172.8,174.4" fill="#FFFFFF"/>
-</svg>
+<svg role="img" aria-label="WPIntegrations Connector with RD Station for WooCommerce" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs><clipPath id="c"><circle cx="128" cy="128" r="128"/></clipPath></defs>
+<circle cx="128" cy="128" r="128" fill="#16234B"/>
+<g clip-path="url(#c)">
+<rect x="64.5" y="56.8" width="95.2" height="104.8" rx="11.9" fill="#FFFFFF"/>
+<rect x="80.4" y="72.7" width="43.1" height="8.7" rx="4.35" fill="#00C2A8"><animate attributeName="width" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.160;0.161;0.200;0.300;1.000" values="43.1;43.1;0;0;43.1;43.1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.100;0.160;0.200;0.205;1.000" values="1;1;0;0;1;1" calcMode="linear"/></rect>
+<rect x="80.4" y="93.3" width="52.6" height="8.7" rx="4.35" fill="#D6DEEE"><animate attributeName="width" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.160;0.161;0.310;0.410;1.000" values="52.6;52.6;0;0;52.6;52.6" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.100;0.160;0.310;0.315;1.000" values="1;1;0;0;1;1" calcMode="linear"/></rect>
+<rect x="80.4" y="113.9" width="27.9" height="8.7" rx="4.35" fill="#D6DEEE"><animate attributeName="width" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.160;0.161;0.420;0.520;1.000" values="27.9;27.9;0;0;27.9;27.9" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.100;0.160;0.420;0.425;1.000" values="1;1;0;0;1;1" calcMode="linear"/></rect>
+<circle r="8" fill="#00C2A8" cx="144.5" cy="120.8" opacity="0"><animate attributeName="cx" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.540;0.660;1.000" values="144.5;144.5;172.4;172.4" calcMode="linear"/><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.540;0.660;1.000" values="120.8;120.8;161.6;161.6" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.530;0.540;0.660;0.670;1.000" values="0;0;1;1;0;0" calcMode="linear"/></circle>
+<circle cx="172.4" cy="161.6" r="39.7" fill="none" stroke="#00C2A8" stroke-width="6" opacity="0"><animate attributeName="r" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.660;0.920;1.000" values="39.7;39.7;69.7;69.7" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" keyTimes="0.000;0.659;0.660;0.920;1.000" values="0;0;0.9;0;0" calcMode="linear"/></circle>
+<g transform="translate(172.4 161.6)"><g><animateTransform attributeName="transform" type="scale" dur="3.6s" repeatCount="indefinite" keyTimes="0;0.66;0.72;0.80;1" values="1;1;1.16;1;1"/><g transform="translate(-172.4 -161.6)">
+<circle cx="172.4" cy="161.6" r="39.7" fill="#00C2A8"/>
+<g><animateTransform attributeName="transform" type="translate" dur="3.6s" repeatCount="indefinite" keyTimes="0;0.68;0.76;0.86;1" values="0 0;0 0;7 0;0 0;0 0"/><rect x="155.9" y="158.5" width="22.7" height="6.2" rx="3.1" fill="#FFFFFF"/><polygon points="172.8,148.8 190.1,161.6 172.8,174.4" fill="#FFFFFF"/></g>
+</g></g></g>
+</g></svg>
