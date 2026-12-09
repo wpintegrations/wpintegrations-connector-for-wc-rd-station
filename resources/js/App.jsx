@@ -79,7 +79,7 @@ export default function App() {
                         <UnorderedListOutlined /> Logs
                       </span>
                     ),
-                    children: <Logs />
+                    children: <Logs meta={meta} />
                   },
                   {
                     key: 'settings',

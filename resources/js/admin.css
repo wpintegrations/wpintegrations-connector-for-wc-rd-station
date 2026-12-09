@@ -233,3 +233,49 @@ input.ant-input.ant-input:focus {
   align-items: center;
   gap: 12px 16px;
 }
+
+/* One-line Pro pointer inside the editor and the log. */
+.wpi-pro-hint {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 8px;
+	margin: 0 0 20px;
+	padding: 8px 12px;
+	border-radius: 8px;
+	background: #f0fbf9;
+	color: #3c434a;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.wpi-pro-hint__badge {
+	padding: 1px 6px;
+	border-radius: 4px;
+	background: #00c2a8;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+.wpi-pro-hint__text {
+	flex: 1 1 240px;
+}
+
+.wpi-pro-hint__link,
+.wpi-pro-hint__link:visited {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: #0b7a6b;
+	font-weight: 600;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.wpi-pro-hint__link:hover,
+.wpi-pro-hint__link:focus {
+	color: #075e52;
+	text-decoration: underline;
+}

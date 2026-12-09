@@ -33,6 +33,7 @@ import {
 import { api } from '../api'
 import { formatDate } from '../format'
 import BrandLoader from '../components/BrandLoader'
+import ProHint from '../components/ProHint'
 
 // Source sentinel: the row's typed value is sent verbatim.
 const STATIC_SOURCE = '_static'
@@ -1134,6 +1135,11 @@ export default function Flows({ meta, onChanged, onGoToSettings }) {
                 </>
               )}
             </Form.List>
+
+            <ProHint url={meta.pro_url} spot="field-map">
+              Create an RD Station CRM deal for every order, with its products and value, marked won or
+              lost as the order completes or is refunded.
+            </ProHint>
 
             {detailFlowFields.map(renderFlowField)}
           </div>

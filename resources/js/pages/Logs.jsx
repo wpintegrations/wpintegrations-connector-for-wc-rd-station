@@ -4,12 +4,13 @@ import { ReloadOutlined, DeleteOutlined } from '@ant-design/icons'
 import { api } from '../api'
 import { formatDate } from '../format'
 import BrandLoader from '../components/BrandLoader'
+import ProHint from '../components/ProHint'
 
 const LEVEL_COLORS = { success: 'green', error: 'red', info: 'blue' }
 const LEVEL_LABELS = { success: 'Success', error: 'Error', info: 'Info' }
 const PER_PAGE = 25
 
-export default function Logs() {
+export default function Logs({ meta }) {
   const { message, modal } = AntApp.useApp()
   const [items, setItems] = useState([])
   const [level, setLevel] = useState('')
@@ -177,6 +178,12 @@ export default function Logs() {
             />
           </Tooltip>
         </Space>
+      )}
+
+      {items.some(i => i.level === 'error') && (
+        <ProHint url={meta?.pro_url} spot="failed-log">
+          Pro retries a failed send on its own.
+        </ProHint>
       )}
 
       <Table
