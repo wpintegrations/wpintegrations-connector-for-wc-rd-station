@@ -8,6 +8,7 @@
 namespace WPIntegrations\WcRdStation\Providers;
 
 use WPIntegrations\WcRdStation\Core\ServiceProvider;
+use WPIntegrations\WcRdStation\Services\ReviewPrompt;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -188,11 +189,12 @@ final class AdminServiceProvider extends ServiceProvider {
 
 		return 'window.wpi_wcrdsBoot = ' . wp_json_encode(
 			array(
-				'restUrl' => esc_url_raw( rest_url( WPI_WCRDS_REST_NS ) ),
-				'nonce'   => wp_create_nonce( 'wp_rest' ),
-				'version' => WPI_WCRDS_VERSION,
-				'tab'     => $tab,
-				'tabUrls' => $tab_urls,
+				'restUrl'   => esc_url_raw( rest_url( WPI_WCRDS_REST_NS ) ),
+				'nonce'     => wp_create_nonce( 'wp_rest' ),
+				'version'   => WPI_WCRDS_VERSION,
+				'tab'       => $tab,
+				'tabUrls'   => $tab_urls,
+				'askReview' => $this->app->make( ReviewPrompt::class )->is_due(),
 			)
 		) . ';';
 	}

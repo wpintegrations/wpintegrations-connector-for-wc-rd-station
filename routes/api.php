@@ -10,6 +10,7 @@ use WPIntegrations\WcRdStation\Http\Controllers\FlowController;
 use WPIntegrations\WcRdStation\Http\Controllers\LogController;
 use WPIntegrations\WcRdStation\Http\Controllers\MetaController;
 use WPIntegrations\WcRdStation\Http\Controllers\OAuthController;
+use WPIntegrations\WcRdStation\Http\Controllers\ReviewController;
 use WPIntegrations\WcRdStation\Http\Controllers\SettingsController;
 
 defined( 'ABSPATH' ) || exit;
@@ -39,6 +40,8 @@ return static function ( WPIntegrations\WcRdStation\Http\Router $router ): void 
 	$router->get( '/logs', array( LogController::class, 'index' ) );
 	$router->post( '/logs/delete', array( LogController::class, 'destroy' ) );
 	$router->post( '/logs/clear', array( LogController::class, 'clear' ) );
+
+	$router->post( '/review/dismiss', array( ReviewController::class, 'dismiss' ) );
 
 	$router->get( '/settings', array( SettingsController::class, 'show' ) );
 	$router->post( '/settings', array( SettingsController::class, 'update' ) );

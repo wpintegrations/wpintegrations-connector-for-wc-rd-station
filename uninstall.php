@@ -36,6 +36,7 @@ delete_option( 'wpi_wcrds_settings' );
 delete_option( 'wpi_wcrds_version' );
 delete_option( 'wpi_wcrds_migrations' );
 delete_option( 'wpi_wcrds_recent_shapes' );
+delete_option( 'wpi_wcrds_review_dismissed' );
 
 // Transients: the order-field cache, plus RD Station field lists swept by prefix.
 delete_transient( 'wpi_wcrds_wc_fields' );
